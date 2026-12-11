@@ -1,0 +1,16 @@
+{
+  "name": "Smart Speed Breaker",
+  "short_name": "Smart Breaker",
+  "description": "3D simulation of a smart speed breaker that lets ambulances pass. Animated by Aditya Prakash.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#0b1222",
+  "theme_color": "#0b1222",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
